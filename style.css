@@ -1,0 +1,77 @@
+.grid-1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.stat {
+    background: rgb(22, 21, 21);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid rgba(60, 13, 13, 0.703);  
+    text-align: center;
+}
+
+.stat .label { font-size: 12px; color: rgb(191, 173, 173); margin-bottom: 6px; }
+.stat .value { font-size: 44px; font-weight: 500; color: #ca2323; }
+.stat .subtitle { font-size: 15px; color: rgb(225, 199, 199); }
+
+
+.HR {
+    margin-top: 40px;
+    background: linear-gradient(135deg, #000000, #460404);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid rgba(60, 13, 13, 0.703);  
+   
+}
+
+.HR .label { font-size: 35px; color: rgb(161, 159, 159); margin-bottom: 6px; margin-left: 250px; text-align: left; }
+.HR .value { font-size: 65px; font-weight: 500; color: #12b825; text-align: center; }
+.HR .subtitle { font-size: 40px; color: rgb(223, 212, 212); text-align:right; margin-right: 50px; }
+
+
+.pictogram {
+    margin-top: 40px;
+    background: linear-gradient(135deg, #000000, #0b0909);
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid rgba(60, 13, 13, 0.703);  
+    text-align: center;
+    font-size: 70px;
+    margin-top: 80px;
+}
+
+.pictogram .subtitle { font-size: 20px; color: rgba(238, 238, 238, 0.856); text-align:center; margin-right: 50px; }
+.pictogram .person.affected { color: #ca2323; }
+.pictogram .person.affectedl { color: #e47b7b; }
+
+.callout {
+    margin-top: 70px;
+    display: flex;
+
+    gap: 1rem;
+    align-items: flex-start;
+  border-left: 3px solid #d9a441;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  font-size: 25px;
+  align-items: center;
+  color: rgba(255, 255, 255, 0.832);
+
+}
+
+.call {
+    margin-top: 250px;
+    font-size: 45px;
+    text-align: center;
+    margin-bottom: 250px;
+    color: rgb(220, 0, 0);
+}

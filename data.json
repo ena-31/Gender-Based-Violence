@@ -1,0 +1,47 @@
+[
+  {
+    "year": 2024,
+    "category": "Abductions (NGO-documented)",
+    "metric_type": "count",
+    "value": 799,
+    "region": "National",
+    "source": "Unspecified NGO report",
+    "source_url": "https://pakobserver.net/persisting-gender-based-violence/"
+  },
+  {
+    "year": 2025,
+    "category": "Honour killings",
+    "metric_type": "count",
+    "value": 470,
+    "region": "National",
+    "source": "HRCP",
+    "source_url": "https://www.thecownews.com/world/pakistan-reports-rise-in-gender-based-violence-in-2025/"
+  },
+  {
+    "year": 2025,
+    "category": "Domestic violence murders",
+    "metric_type": "count",
+    "value": 1332,
+    "region": "National",
+    "source": "HRCP",
+    "source_url": "https://www.thecownews.com/world/pakistan-reports-rise-in-gender-based-violence-in-2025/"
+  },
+  {
+    "year": 2025,
+    "category": "Cyber harassment cases",
+    "metric_type": "count",
+    "value": 2586,
+    "region": "National",
+    "source": "HRCP",
+    "source_url": "https://www.thecownews.com/world/pakistan-reports-rise-in-gender-based-violence-in-2025/"
+  },
+  {
+    "year": 2025,
+    "category": "Rape cases",
+    "metric_type": "count",
+    "value": 3815,
+    "region": "National",
+    "source": "HRCP",
+    "source_url": "https://www.thecownews.com/world/pakistan-reports-rise-in-gender-based-violence-in-2025/"
+  }
+]
